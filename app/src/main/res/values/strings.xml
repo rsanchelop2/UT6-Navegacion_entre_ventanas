@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">UT6-Navegacion_entre_ventanas</string>
+    <string name="modulo">Desarrollo de Interfaces</string>
+    <string name="nombre">Escribe tu nombre:</string>
+    <string name="aceptar">Aceptar</string>
+    <string name="alumno">App creada por Raul</string>
 </resources>
